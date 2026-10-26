@@ -54,7 +54,7 @@ function Navbar() {
 
         {/* Resume Button */}
         <a
-          href="#"
+          href="public/Mayank_Resume.pdf"
           className="resume-btn"
           download
         >
