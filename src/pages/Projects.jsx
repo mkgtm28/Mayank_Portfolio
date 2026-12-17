@@ -48,6 +48,7 @@ function Projects() {
           github="https://github.com/mkgtm28/PartTrack-Pro"
           projectLink="https://github.com/mkgtm28/PartTrack-Pro"
         />
+
         <ProjectCard
           number="02"
           icon={<UserCheck size={28} />}
@@ -68,6 +69,7 @@ function Projects() {
           github="https://github.com/mkgtm28/Mayank_Portfolio"
           projectLink="https://mayank-portfolio-pearl.vercel.app"
         />
+
         <ProjectCard
           number="03"
           icon={<QrCode size={28} />}
@@ -91,6 +93,7 @@ function Projects() {
           github="https://github.com/mkgtm28/E-Commerce-Platform"
           projectLink="https://github.com/mkgtm28/E-Commerce-Platform"
         />
+
         <ProjectCard
           number="04"
           icon={<QrCode size={28} />}
@@ -110,6 +113,55 @@ function Projects() {
           ]}
           github="https://github.com/mkgtm28/SMRM_project"
           projectLink="https://github.com/mkgtm28/SMRM_project"
+        />
+
+        <ProjectCard
+          number="05"
+          icon={<QrCode size={28} />}
+          title="DIET Website"
+          type="College-website"
+          description="College website includes admissions, enquiry, job opportunities, and notices."
+          features={[
+            "Update Notices",
+            "Carry Admission Queries",
+            "College Job Opportunities",
+            "Addmission Form",
+            "Contect Form",
+          ]}
+          tech={[
+            "React",
+            "CSS",
+            "JavaScript",
+            "Backend Contact",
+          ]}
+          github="https://github.com/mkgtm28/College-website"
+          projectLink="https://github.com/mkgtm28/College-website"
+        />
+
+        <ProjectCard
+          number="05"
+          icon={<QrCode size={28} />}
+          title="student-management-api"
+          type="Management API"
+          description="A Student Management REST API built with Node.js, Express.js, and MySQL, featuring CRUD operations, input validation, search, filtering, pagination, JWT authentication, role-based authorization, and API security."
+          features={[
+            "Login",
+            "Admin Authentication and Authorization",
+            "Get all record",
+            "Add new student",
+            "Update student record",
+            "Delete Student record",
+          ]}
+          tech={[
+            "JavaScript",
+            "Nodejs",
+            "Expressjs",
+            "mysql",
+            "bcryt",
+            "jwt-authentication",
+          ]}
+          github="https://github.com/mkgtm28/student-management-api"
+          projectLink="https://github.com/mkgtm28/student-management-api"
         />
 
       </section>
