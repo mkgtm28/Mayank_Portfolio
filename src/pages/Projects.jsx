@@ -1,6 +1,8 @@
 import {
   QrCode,
   UserCheck,
+  Globe,
+  Code,
 } from "lucide-react";
 
 import ProjectCard from "../components/ProjectCard";
@@ -72,7 +74,7 @@ function Projects() {
 
         <ProjectCard
           number="03"
-          icon={<QrCode size={28} />}
+          icon={<Globe size={28} />}
           title="ShopEase"
           type="Online Shopping Website"
           description="A full-featured e-commerce platform that allows users to browse products, add items to their cart, and complete purchases securely."
@@ -96,7 +98,7 @@ function Projects() {
 
         <ProjectCard
           number="04"
-          icon={<QrCode size={28} />}
+          icon={<Globe size={28} />}
           title="SMRM_Group"
           type="Group Project"
           description="A collaborative project developed with a team to showcase our skills in web development and project management."
@@ -117,7 +119,7 @@ function Projects() {
 
         <ProjectCard
           number="05"
-          icon={<QrCode size={28} />}
+          icon={<Globe size={28} />}
           title="DIET Website"
           type="College-website"
           description="College website includes admissions, enquiry, job opportunities, and notices."
@@ -140,7 +142,7 @@ function Projects() {
 
         <ProjectCard
           number="06"
-          icon={<QrCode size={28} />}
+          icon={<Code size={28} />}
           title="student-management-api"
           type="Management API"
           description="A Student Management REST API built with Node.js, Express.js, and MySQL, featuring CRUD operations, input validation, search, filtering, pagination, JWT authentication, role-based authorization, and API security."
