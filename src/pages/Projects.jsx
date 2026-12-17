@@ -139,7 +139,7 @@ function Projects() {
         />
 
         <ProjectCard
-          number="05"
+          number="06"
           icon={<QrCode size={28} />}
           title="student-management-api"
           type="Management API"
