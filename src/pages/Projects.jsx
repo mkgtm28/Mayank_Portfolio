@@ -77,7 +77,7 @@ function Projects() {
           icon={<Globe size={28} />}
           title="ShopEase"
           type="Online Shopping Website"
-          description="A full-featured e-commerce platform that allows users to browse products, add items to their cart, and complete purchases securely."
+          description="A full-featured e-commerce platform that allows users to browse products, add and remove items to their cart, and complete purchases securely."
           features={[
             "Product Browsing",
             "Shopping Cart",
